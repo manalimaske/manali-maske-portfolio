@@ -1,0 +1,17 @@
+# Source material and working files (not needed on the live site)
+animation frames/
+animation video.mp4
+font style.png
+home srceen.jpg
+indoor screen.jpg
+manali maske.jpg
+manali maske.jpeg
+pose.jpg
+scroll-animation.html
+ui/
+
+# Editor / tooling
+.claude/
+.vscode/
+.DS_Store
+Thumbs.db

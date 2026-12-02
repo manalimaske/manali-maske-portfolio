@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" font-family="Helvetica, Arial, sans-serif">
+  <!-- FinScope concept dashboard (placeholder until real screenshots exist) -->
+  <rect width="1600" height="1000" fill="#F3F1EC"/>
+  <rect x="0" y="0" width="280" height="1000" fill="#16302B"/>
+  <text x="48" y="92" fill="#F3F1EC" font-size="38" font-weight="700">finscope</text>
+  <g fill="#9FB8AE" font-size="24">
+    <rect x="32" y="160" width="216" height="56" rx="12" fill="#24463F"/>
+    <text x="56" y="197" fill="#F3F1EC">Dashboard</text>
+    <text x="56" y="277">Income</text>
+    <text x="56" y="347">Expenses</text>
+    <text x="56" y="417">Budgets</text>
+    <text x="56" y="487">Savings</text>
+    <text x="56" y="557">Reports</text>
+  </g>
+  <text x="340" y="104" fill="#16302B" font-size="44" font-weight="700">Spending this month</text>
+  <text x="340" y="150" fill="#7A7F7A" font-size="24">November · all accounts</text>
+
+  <g>
+    <rect x="340" y="200" width="380" height="170" rx="20" fill="#fff"/>
+    <text x="372" y="250" fill="#7A7F7A" font-size="22">Income</text>
+    <text x="372" y="318" fill="#16302B" font-size="54" font-weight="700">₹ 42,000</text>
+    <rect x="750" y="200" width="380" height="170" rx="20" fill="#fff"/>
+    <text x="782" y="250" fill="#7A7F7A" font-size="22">Expenses</text>
+    <text x="782" y="318" fill="#C66F7E" font-size="54" font-weight="700">₹ 18,240</text>
+    <rect x="1160" y="200" width="380" height="170" rx="20" fill="#16302B"/>
+    <text x="1192" y="250" fill="#9FB8AE" font-size="22">Saved</text>
+    <text x="1192" y="318" fill="#F3F1EC" font-size="54" font-weight="700">₹ 23,760</text>
+  </g>
+
+  <rect x="340" y="400" width="790" height="540" rx="20" fill="#fff"/>
+  <text x="372" y="452" fill="#16302B" font-size="26" font-weight="700">Monthly report</text>
+  <g fill="#D9E4DF">
+    <rect x="400" y="660" width="56" height="230" rx="8"/><rect x="500" y="600" width="56" height="290" rx="8"/>
+    <rect x="600" y="700" width="56" height="190" rx="8"/><rect x="700" y="560" width="56" height="330" rx="8"/>
+    <rect x="800" y="640" width="56" height="250" rx="8"/><rect x="900" y="590" width="56" height="300" rx="8"/>
+  </g>
+  <rect x="1000" y="520" width="56" height="370" rx="8" fill="#16302B"/>
+  <polyline points="428,640 528,590 628,660 728,540 828,610 928,570 1028,500" fill="none" stroke="#C66F7E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="1160" y="400" width="380" height="540" rx="20" fill="#fff"/>
+  <text x="1192" y="452" fill="#16302B" font-size="26" font-weight="700">By category</text>
+  <circle cx="1350" cy="610" r="110" fill="none" stroke="#D9E4DF" stroke-width="44"/>
+  <circle cx="1350" cy="610" r="110" fill="none" stroke="#16302B" stroke-width="44" stroke-dasharray="260 432" transform="rotate(-90 1350 610)"/>
+  <circle cx="1350" cy="610" r="110" fill="none" stroke="#C66F7E" stroke-width="44" stroke-dasharray="150 542" stroke-dashoffset="-260" transform="rotate(-90 1350 610)"/>
+  <g font-size="22" fill="#3B3B39">
+    <circle cx="1206" cy="790" r="9" fill="#16302B"/><text x="1226" y="798">Rent &amp; bills</text>
+    <circle cx="1206" cy="836" r="9" fill="#C66F7E"/><text x="1226" y="844">Food</text>
+    <circle cx="1206" cy="882" r="9" fill="#D9E4DF"/><text x="1226" y="890">Everything else</text>
+  </g>
+</svg>
